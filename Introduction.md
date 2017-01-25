@@ -1,6 +1,8 @@
 If you've used jQuery, Harness will seem somewhat similar. However, Harness will encourage you to use vanilla JS where possible by returning the actual nodes of whatever you're working with. This is intentional to keep you as close to vanilla JS as possible.
 
-Harness came about as a realization that many developers I meet have 'taught' themselves into a dependence on jQuery to do anything with Javascript. **If all you have is a hammer, everything looks like a nail.**
+Harness came about as a realization that many developers I meet have 'taught' themselves into a dependence on jQuery to do anything with Javascript.
+
+*If all you have is a hammer, everything looks like a nail.*
 
 ### Harness Prefers Native Javascript
 Harness seeks to 'force' users into using the easier parts of native javascript, while abstracting some of the not-so-friendly aspects of it.
