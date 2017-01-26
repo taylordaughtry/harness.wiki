@@ -3,7 +3,7 @@ Harness provides an `each` method to loop through nodes. Again, since Harness se
 ```js
 var crazyElements = $('.crazy-element');
 
-$(crazyElements).each(function(el) {
+crazyElements.each(function(el) {
   el.className = 'cant-even';
 });
 ```
