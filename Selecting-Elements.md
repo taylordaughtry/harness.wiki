@@ -3,7 +3,7 @@ Selecting with Harness is much the same as selecting with any other framework: `
 Here are a few examples:
 
 ```js
-$('a')
+$('a');
 $('#sample-id');
 $('[attribute-selector*="selection"]');
 ```
