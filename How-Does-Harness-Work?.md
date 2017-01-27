@@ -2,9 +2,9 @@ Harness relies on [Gulp.js](http://gulpjs.com/) for running its tasks. (Grunt vs
 
 Here's what happens when you run `npm run watch`:
 
-1. NPM sees that `watch` is an NPM script, and executes that script. (`package.json` line 39)
-2. In that line, the gulp tasks you see are executed synchronously:
- - `gulp clean` removes any harness-compiled files from your `basePaths.dest` directory
- - `gulp scripts` Runs JSHint on your JS files in the `source/js` directory, compresses them, combines them into one file, and places it into your `basePaths.dest` directory.
- - `gulp styles` Combines your CSS files (in stylus format), compiles them into native CSS, and places them into your `basePaths.dest`
- - `gulp watch` runs the `watch` task, which monitors your files for changes, and recompiles them.
+First, NPM sees that `watch` is an NPM script, and executes that script. (`package.json` line 39). The gulp tasks you see are executed synchronously:
+
+2. `gulp clean` removes any harness-compiled files from your `basePaths.dest` directory
+3. `gulp scripts` Runs JSHint on your JS files in the `source/js` directory, compresses them, combines them into one file, and places it into your `basePaths.dest` directory.
+4. `gulp styles` Combines your CSS files (in stylus format), compiles them into native CSS, and places them into your `basePaths.dest`
+5. `gulp watch` runs the `watch` task, which monitors your files for changes, and recompiles them.
