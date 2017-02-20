@@ -37,7 +37,7 @@ Harness.routes.make('contact', {
             data: $(this).serializeForm(),
             success: function(response) {
                 // ...
-        }
+            }
         });
 
         e.preventDefault();
